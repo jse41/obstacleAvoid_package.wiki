@@ -5,7 +5,11 @@ ROS (Robotic Operating System) is anything but an operating system, in reality, 
 ----- 
 
 ## Helpful Information 
-[Topics](Topics)
+
+| [Topics](Topics)| [Information](About)| [Other Resources](Other) |
+| --- | :---: | ---:|
+|Information about Topics in ROS | General Information about stuff | Other Stuff that may be Helpful | 
+ 
 
 ## Description 
 
