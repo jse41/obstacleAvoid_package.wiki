@@ -1,1 +1,1 @@
-[Home](Home)|[About](About)|[Other](Other)
+[Home](Home)   |   [About](About)   |   [Other](Other)
